@@ -12,9 +12,10 @@ adipiscing elit.
 | Ipsumweed | yellow | one per head |
 | Dolor bell | blue | one per bell, also when hanging |
 | Amet clover | white or pink | one per round head |
+| Tempor daisy | white with yellow centre | one per head; closed buds are not counted |
 | Other | any | one per head, add a note |
 
-Partly hidden flowers count when more than half of the head is visible.
+Partly hidden flowers count when at least a third of the head is visible.
 
 ## 2. Pollinators
 
@@ -32,4 +33,5 @@ Partly hidden flowers count when more than half of the head is visible.
 
 - Sed ut perspiciatis unde omnis iste natus: a flower cut by the frame edge counts only if its centre is inside.
 - Two insects on one flower get two boxes.
+- An insect flying between two flowers is boxed once, on the flower it is closest to.
 - Reflections in water are not counted. Nemo enim ipsam voluptatem quia voluptas sit aspernatur.
