@@ -1,13 +1,13 @@
 {
   "version": 1,
   "document": "docs/protocol/index.md",
-  "documentSha": "62e4384f3c0f059fb11da05f9f58c9bcb4fff522",
+  "documentSha": "cc1f0d68faa62147e3dfc58bfe7b10bd1ca378b7",
   "comments": [
     {
       "id": "a95e0cf3-0f8a-48d7-b3b5-aae2f995250d",
       "anchor": {
-        "key": "19nkmrn.1",
-        "hash": "19nkmrn",
+        "key": "1x57kpr.1",
+        "hash": "1x57kpr",
         "heading": "1. Purpose and scope",
         "excerpt": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. This protocol describes how annotators mark wildflowers, pollinators and weather conditions on photogra"
       },
@@ -16,7 +16,8 @@
       "created": "2026-12-14T17:35:17.866Z",
       "body": "sdf",
       "resolved": false,
-      "replies": []
+      "replies": [],
+      "updated": "2026-12-15T08:24:34.714Z"
     },
     {
       "id": "658c7ddd-c7d2-4a4f-b0ae-b9ac46c1499f",
