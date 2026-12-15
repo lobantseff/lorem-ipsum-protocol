@@ -6,7 +6,7 @@
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. This protocol describes how annotators mark
 **wildflowers**, **pollinators** and **weather conditions** on photographs taken along the imaginary
-*Lorem Meadow* transect. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+*Lorem Meadow* transect. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. test edit
 
 The protocol is split into parts, one per annotation scope:
 
